@@ -149,7 +149,7 @@ A tourist guide website designed to help users explore destinations, budgets and
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contributions
 
 <div align="center">
 
